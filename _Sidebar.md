@@ -1,6 +1,6 @@
 
 
-<h2 align='center'>✨ 테스트 지표 목차 ✨</h2>
+<h2 align='center'>✨ [로컬]테스트 지표 목차 ✨</h2>
 
 <details align = 'center'>
   <summary><strong>📘 JOB MATCHING 시나리오 테스트 </strong></summary>
@@ -36,7 +36,7 @@
 
 </details>
 
-<h2 align='center'>✨ [인프라]테스트 지표 목차 ✨</h2>
+<h2 align='center'>✨ [배포]테스트 지표 목차 ✨</h2>
 
 <details align = 'center'>
   <summary><strong>📘 JOB MATCHING 시나리오 테스트 </strong></summary>
