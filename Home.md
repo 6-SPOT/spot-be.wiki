@@ -1,13 +1,12 @@
 <h1 align='center'>☁️ WELCOME TO SPOT API WIKI !</h1>
 
-<div align = 'center'><img src= 'https://github.com/user-attachments/assets/d0c2d5be-01d8-491e-b361-2a5da667eb17' width = 60%/></div>
+<div align = 'center'><img src= 'https://github.com/user-attachments/assets/d0c2d5be-01d8-491e-b361-2a5da667eb17' width = 40%/></div>
 
 
 
 <h2 align='center'>✨ [로컬]테스트 지표 목차 ✨</h2>
 
-<details align = 'center'>
-  <summary><strong>📘 JOB MATCHING 시나리오 테스트 </strong></summary>
+<div align = 'center'>
   <br>
 
   🎯 **시나리오 진행 단계별 정리**  
@@ -38,13 +37,11 @@
   🔹 [[ [10]_시나리오_10차 ]]
   <!-- -->
 
-</details>
+</div>
 
 <h2 align='center'>✨ [배포]테스트 지표 목차 ✨</h2>
 
-<details align = 'center'>
-  <summary><strong>📘 JOB MATCHING 시나리오 테스트 </strong></summary>
-  <br>
+<div align = 'center'>
 
   🎯 **시나리오 진행 단계별 정리**  
   아래 항목을 클릭하면 각 테스트 지표와 결과 LOG로 넘어갑니다.
@@ -65,4 +62,4 @@
   <!-- -->
  
 
-</details>
+</div>
