@@ -2,10 +2,7 @@
 
 <h2 align='center'>✨ [로컬]테스트 지표 목차 ✨</h2>
 
-<details align = 'center'>
-  <summary><strong>📘 JOB MATCHING 시나리오 테스트 </strong></summary>
-  <br>
-
+<div align = 'center'>
   🎯 **시나리오 진행 단계별 정리**  
   아래 항목을 클릭하면 각 테스트 지표와 결과 LOG로 넘어갑니다.
 
@@ -34,13 +31,11 @@
   🔹 [[ [10]_시나리오_10차 ]]
   <!-- -->
 
-</details>
+</div>
 
 <h2 align='center'>✨ [배포]테스트 지표 목차 ✨</h2>
 
-<details align = 'center'>
-  <summary><strong>📘 JOB MATCHING 시나리오 테스트 </strong></summary>
-  <br>
+<div align = 'center'>
 
   🎯 **시나리오 진행 단계별 정리**  
   아래 항목을 클릭하면 각 테스트 지표와 결과 LOG로 넘어갑니다.
@@ -61,4 +56,4 @@
   <!-- -->
  
 
-</details>
+</div>
